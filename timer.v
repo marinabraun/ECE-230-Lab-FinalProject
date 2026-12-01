@@ -29,45 +29,45 @@ module timer(
     assign D5 = load ? load_value[5] : (state[5] ^ T5);
 
     dff ff0(
-        .D(D0),
+        .d(D0),
         .clk(clk),
-        .reset(rst),
-        .Q(state[0])
+        .rst(rst),
+        .q(state[0])
     );
 
     dff ff1(
-        .D(D1),
+        .d(D1),
         .clk(clk),
-        .reset(rst),
-        .Q(state[1])
+        .rst(rst),
+        .q(state[1])
     );
 
     dff ff2(
-        .D(D2),
+        .d(D2),
         .clk(clk),
-        .reset(rst),
-        .Q(state[2])
+        .rst(rst),
+        .q(state[2])
     );
 
     dff ff3(
-        .D(D3),
+        .d(D3),
         .clk(clk),
-        .reset(rst),
-        .Q(state[3])
+        .rst(rst),
+        .q(state[3])
     );
 
     dff ff4(
-        .D(D4),
+        .d(D4),
         .clk(clk),
-        .reset(rst),
-        .Q(state[4])
+        .rst(rst),
+        .q(state[4])
     );
 
     dff ff5(
-        .D(D5),
+        .d(D5),
         .clk(clk),
-        .reset(rst),
-        .Q(state[5])
+        .rst(rst),
+        .q(state[5])
     );
 
 endmodule
